@@ -129,21 +129,20 @@ export default function Home() {
       </section>
 
       {/* BOOKING */}
-      <section id="booking" className="py-28 text-center bg-black text-white">
-        <h2 className="text-4xl font-light mb-6">Book Your Visit</h2>
+      <section id="booking" className="py-28 px-6 bg-black text-white">
+  <h2 className="text-4xl font-light text-center mb-10">
+    Book Your Appointment
+  </h2>
 
-        <p className="mb-10 text-gray-300 max-w-xl mx-auto">
-          Schedule your consultation and begin your journey to radiant skin.
-        </p>
-
-        <a
-          href="https://calendly.com"
-          target="_blank"
-          className="bg-white text-black px-8 py-4 rounded-full"
-        >
-          Book Now
-        </a>
-      </section>
+  <div className="max-w-4xl mx-auto">
+    <iframe
+      src="https://calendly.com/georgekahingo/new-meeting"
+      width="100%"
+      height="700"
+      className="rounded-2xl"
+    ></iframe>
+  </div>
+</section>
 
       {/* FOOTER */}
       <footer className="py-10 text-center text-gray-400 text-sm">
