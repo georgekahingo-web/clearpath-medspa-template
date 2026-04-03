@@ -95,7 +95,7 @@ export default function Home() {
         <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
 
           <img
-            src="/images/spa1.jpg"
+            src="/images/spa2.jpg"
             alt="Spa"
             className="rounded-2xl w-full h-[400px] object-cover"
           />
